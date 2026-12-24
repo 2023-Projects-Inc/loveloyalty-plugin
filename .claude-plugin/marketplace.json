@@ -1,0 +1,11 @@
+{
+  "name": "loveloyalty",
+  "owner": { "name": "Love Loyalty" },
+  "plugins": [
+    {
+      "name": "loveloyalty",
+      "source": "./",
+      "description": "Read and change a store's Love Loyalty program."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "loveloyalty": { "serverUrl": "https://api.loveloyalty.app/mcp" }
+  }
+}

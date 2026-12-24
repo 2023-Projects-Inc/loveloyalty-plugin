@@ -1,0 +1,11 @@
+{
+  "name": "loveloyalty",
+  "interface": { "displayName": "Love Loyalty" },
+  "plugins": [
+    {
+      "name": "loveloyalty",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" }
+    }
+  ]
+}

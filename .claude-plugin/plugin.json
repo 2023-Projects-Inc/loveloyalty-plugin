@@ -1,0 +1,6 @@
+{
+  "name": "loveloyalty",
+  "version": "1.0.0",
+  "description": "Read and change a store's Love Loyalty program from Claude Code.",
+  "author": { "name": "Love Loyalty" }
+}
