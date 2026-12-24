@@ -33,21 +33,21 @@ and steps in Shopify's theme editor. The tool gives the merchant the admin page 
 **Claude Code**
 
 ```
-/plugin marketplace add 2023-Projects-Inc/loveloyalty-plugin
+/plugin marketplace add Love-Commerce-Apps/loveloyalty-plugin
 /plugin install loveloyalty@loveloyalty
 ```
 
 **Codex**
 
 ```
-codex plugin marketplace add https://github.com/2023-Projects-Inc/loveloyalty-plugin.git
+codex plugin marketplace add https://github.com/Love-Commerce-Apps/loveloyalty-plugin.git
 codex plugin add loveloyalty@loveloyalty
 ```
 
 **Antigravity**
 
 ```
-agy plugin install https://github.com/2023-Projects-Inc/loveloyalty-plugin
+agy plugin install https://github.com/Love-Commerce-Apps/loveloyalty-plugin
 ```
 
 **Cursor (Grok Build)**
