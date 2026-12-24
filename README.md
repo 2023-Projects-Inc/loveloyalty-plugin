@@ -37,9 +37,6 @@ and steps in Shopify's theme editor. The tool gives the merchant the admin page 
 /plugin install loveloyalty@loveloyalty
 ```
 
-Without the plugin:
-`claude mcp add --transport http --scope user loveloyalty https://api.loveloyalty.app/mcp`
-
 **Codex**
 
 ```
@@ -47,15 +44,11 @@ codex plugin marketplace add https://github.com/2023-Projects-Inc/loveloyalty-pl
 codex plugin add loveloyalty@loveloyalty
 ```
 
-Without the plugin: `codex mcp add loveloyalty --url https://api.loveloyalty.app/mcp`
-
 **Antigravity**
 
 ```
 agy plugin install https://github.com/2023-Projects-Inc/loveloyalty-plugin
 ```
-
-Without the plugin: `agy mcp add -t http loveloyalty https://api.loveloyalty.app/mcp`
 
 **Cursor (Grok Build)**
 
